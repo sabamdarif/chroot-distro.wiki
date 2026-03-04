@@ -19,7 +19,7 @@ When you install Flatpak for the first time you must logout and login back once,
 
 Then add Flathub using this command:
 ```bash
-flatpak remote-add --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo
+sudo flatpak remote-add --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo
 ```
 Then logout and login back.
 
