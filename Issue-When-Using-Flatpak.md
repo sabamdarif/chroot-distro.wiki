@@ -12,7 +12,7 @@ Login into chroot-distro using the command:
 > I will be using Debian as an example 
 
 ```bash
-chroot-distro login debian
+chroot-distro login --user USERNAME debian
 ```
 
 When you install Flatpak for the first time you must logout and login back once, and when you do that you might see a message saying `Warning: bwrap (Flatpak) does not have setuid bit set.` which is OK.
