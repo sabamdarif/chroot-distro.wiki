@@ -73,12 +73,6 @@ crw-------. 1 root root 10, 229 Mar  3 13:29 /dev/fuse
 ```bash
 sudo chmod 666 /dev/fuse
 ```
-- Make /dev/fuse persist across reboots:
-```bash
-sudo tee /etc/udev/rules.d/99-fuse.rules << 'EOF'
-KERNEL=="fuse", MODE="0666"
-EOF
-```
 If not, then try installing fuse:
 ```bash
 sudo apt install fuse3
